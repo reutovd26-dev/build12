@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-14T00:04:13+00:00",
+  "window": 30,
+  "batch": 1,
+  "runs": 300,
+  "warmup": 30,
+  "threshold_ms": 100.0,
+  "environment": {
+    "python": "3.11.2",
+    "platform": "Linux-5.10.134-013.15.kangaroo.al8.x86_64-x86_64-with-glibc2.36",
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "onnxruntime": "1.32.0",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 2
+  },
+  "backends": {
+    "onnx": {
+      "backend": "onnx",
+      "arch": "mlp",
+      "model": "/tmp/arena/tenants/9c4ac760-993a-43da-bac9-c1c263305f07/sessions/1648f564-70d8-5c82-8d2b-dff2083507f2/workspace/build10/models/default/model.onnx",
+      "runs": 300,
+      "batch": 1,
+      "p50_ms": 0.0094,
+      "p95_ms": 0.0139,
+      "p99_ms": 0.0226,
+      "mean_ms": 0.0105,
+      "min_ms": 0.009,
+      "max_ms": 0.0296,
+      "windows_per_sec": 95059.5,
+      "threshold_ms": 100.0,
+      "passed": true
+    },
+    "torch": {
+      "backend": "torch",
+      "arch": "mlp",
+      "model": "/tmp/arena/tenants/9c4ac760-993a-43da-bac9-c1c263305f07/sessions/1648f564-70d8-5c82-8d2b-dff2083507f2/workspace/build10/models/default/model.pt",
+      "runs": 300,
+      "batch": 1,
+      "p50_ms": 0.0673,
+      "p95_ms": 0.0872,
+      "p99_ms": 0.1111,
+      "mean_ms": 0.1262,
+      "min_ms": 0.0646,
+      "max_ms": 16.4825,
+      "windows_per_sec": 7921.5,
+      "threshold_ms": 100.0,
+      "passed": true
+    }
+  },
+  "status": "PASS"
+}
